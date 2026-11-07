@@ -1,0 +1,31 @@
+{
+  "quarter_hours": 105216,
+  "train_until": "2025-01-01",
+  "lag_quarter_hours": 1,
+  "horizons": [
+    "15 min",
+    "30 min",
+    "1 h",
+    "2 h",
+    "4 h",
+    "6 h"
+  ],
+  "missing_share": {
+    "actual_solar": 0.0,
+    "actual_wind_offshore": 0.0,
+    "actual_wind_onshore": 0.0,
+    "da_solar": 0.0,
+    "da_wind_offshore": 0.0,
+    "da_wind_onshore": 0.0,
+    "id_solar": 0.0,
+    "id_wind_offshore": 0.0,
+    "id_wind_onshore": 0.0,
+    "cur_solar": 0.0,
+    "cur_wind_offshore": 0.0,
+    "cur_wind_onshore": 0.0009,
+    "dwd_wind": 0.0,
+    "dwd_wind_stations": 0.0,
+    "dwd_ghi": 0.0,
+    "dwd_ghi_stations": 0.0
+  }
+}

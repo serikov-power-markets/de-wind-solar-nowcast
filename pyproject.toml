@@ -1,0 +1,20 @@
+[project]
+name = "nowcast"
+version = "0.1.0"
+description = "Intraday nowcasts of German wind and solar generation: correcting the TSO day-ahead forecast with live generation and DWD observations"
+requires-python = ">=3.11"
+dependencies = ["pandas>=2.2", "numpy>=2.0", "scikit-learn>=1.5"]
+
+[project.optional-dependencies]
+test = ["pytest>=8"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["nowcast*"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

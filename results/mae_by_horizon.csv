@@ -1,0 +1,127 @@
+target,horizon,steps,method,mae_mw,rmse_mw,skill_vs_day_ahead,coverage,mae_mw_daylight
+wind_onshore,15 min,1,TSO day-ahead,1176.4464,1625.0638,0.0000,1.0000,1176.4464
+wind_onshore,15 min,1,day-ahead + persisted error,282.7662,424.3914,0.7596,1.0000,282.7662
+wind_onshore,15 min,1,persistence of generation,454.0535,640.4187,0.6140,1.0000,454.0535
+wind_onshore,15 min,1,ridge correction,252.9102,371.2805,0.7850,1.0000,252.9102
+wind_onshore,15 min,1,boosting correction,236.8249,353.2589,0.7987,1.0000,236.8249
+wind_onshore,15 min,1,TSO intraday (reference),775.7948,1192.9431,0.3406,1.0000,775.7948
+wind_onshore,15 min,1,TSO current (reference),553.1379,817.0377,0.5298,0.9973,553.1379
+wind_onshore,30 min,2,TSO day-ahead,1176.4391,1625.0562,0.0000,1.0000,1176.4391
+wind_onshore,30 min,2,day-ahead + persisted error,386.6313,565.1004,0.6714,1.0000,386.6313
+wind_onshore,30 min,2,persistence of generation,657.0597,921.0055,0.4415,1.0000,657.0597
+wind_onshore,30 min,2,ridge correction,349.6608,502.6408,0.7028,1.0000,349.6608
+wind_onshore,30 min,2,boosting correction,324.6483,469.6372,0.7240,1.0000,324.6483
+wind_onshore,30 min,2,TSO intraday (reference),775.7894,1192.9391,0.3406,1.0000,775.7894
+wind_onshore,30 min,2,TSO current (reference),553.1325,817.0317,0.5298,0.9973,553.1325
+wind_onshore,1 h,4,TSO day-ahead,1176.4238,1625.0369,0.0000,1.0000,1176.4238
+wind_onshore,1 h,4,day-ahead + persisted error,564.1265,805.3734,0.5205,1.0000,564.1265
+wind_onshore,1 h,4,persistence of generation,1043.9385,1454.5843,0.1126,1.0000,1043.9385
+wind_onshore,1 h,4,ridge correction,514.2428,724.9296,0.5629,1.0000,514.2428
+wind_onshore,1 h,4,boosting correction,475.6055,672.0052,0.5957,1.0000,475.6055
+wind_onshore,1 h,4,TSO intraday (reference),775.7753,1192.9243,0.3406,1.0000,775.7753
+wind_onshore,1 h,4,TSO current (reference),553.1184,817.0101,0.5298,0.9973,553.1184
+wind_onshore,2 h,8,TSO day-ahead,1176.4275,1625.0420,0.0000,1.0000,1176.4275
+wind_onshore,2 h,8,day-ahead + persisted error,837.2870,1169.1460,0.2883,1.0000,837.2870
+wind_onshore,2 h,8,persistence of generation,1748.9054,2409.7152,-0.4866,1.0000,1748.9054
+wind_onshore,2 h,8,ridge correction,759.4436,1048.7291,0.3544,1.0000,759.4436
+wind_onshore,2 h,8,boosting correction,706.3743,985.4355,0.3996,1.0000,706.3743
+wind_onshore,2 h,8,TSO intraday (reference),775.7687,1192.9154,0.3406,1.0000,775.7687
+wind_onshore,2 h,8,TSO current (reference),553.1117,816.9970,0.5298,0.9973,553.1117
+wind_onshore,4 h,16,TSO day-ahead,1176.4458,1625.0632,0.0000,1.0000,1176.4458
+wind_onshore,4 h,16,day-ahead + persisted error,1146.7471,1593.9710,0.0252,1.0000,1146.7471
+wind_onshore,4 h,16,persistence of generation,2891.1225,3914.4880,-1.4575,1.0000,2891.1225
+wind_onshore,4 h,16,ridge correction,985.3598,1356.2280,0.1624,1.0000,985.3598
+wind_onshore,4 h,16,boosting correction,949.2557,1310.2914,0.1931,1.0000,949.2557
+wind_onshore,4 h,16,TSO intraday (reference),775.7936,1192.9423,0.3406,1.0000,775.7936
+wind_onshore,4 h,16,TSO current (reference),553.1368,817.0365,0.5298,0.9973,553.1368
+wind_onshore,6 h,24,TSO day-ahead,1176.4883,1625.0846,0.0000,1.0000,1176.4883
+wind_onshore,6 h,24,day-ahead + persisted error,1323.2535,1824.8721,-0.1247,1.0000,1323.2535
+wind_onshore,6 h,24,persistence of generation,3771.7603,5040.6743,-2.2059,1.0000,3771.7603
+wind_onshore,6 h,24,ridge correction,1073.3414,1473.3682,0.0877,1.0000,1073.3414
+wind_onshore,6 h,24,boosting correction,1054.6674,1444.0545,0.1035,1.0000,1054.6674
+wind_onshore,6 h,24,TSO intraday (reference),775.8132,1192.9507,0.3406,1.0000,775.8132
+wind_onshore,6 h,24,TSO current (reference),553.1563,817.0487,0.5298,0.9973,553.1563
+wind_offshore,15 min,1,TSO day-ahead,518.9229,722.3117,0.0000,1.0000,518.9229
+wind_offshore,15 min,1,day-ahead + persisted error,162.9825,250.3601,0.6859,1.0000,162.9825
+wind_offshore,15 min,1,persistence of generation,181.3470,271.2409,0.6505,1.0000,181.3470
+wind_offshore,15 min,1,ridge correction,157.2173,238.7422,0.6970,1.0000,157.2173
+wind_offshore,15 min,1,boosting correction,158.5236,240.3795,0.6945,1.0000,158.5236
+wind_offshore,15 min,1,TSO intraday (reference),401.8282,588.6357,0.2256,1.0000,401.8282
+wind_offshore,15 min,1,TSO current (reference),303.1482,426.6414,0.4158,1.0000,303.1482
+wind_offshore,30 min,2,TSO day-ahead,518.9229,722.3117,0.0000,1.0000,518.9229
+wind_offshore,30 min,2,day-ahead + persisted error,210.7975,312.7937,0.5938,1.0000,210.7975
+wind_offshore,30 min,2,persistence of generation,243.0266,354.1721,0.5317,1.0000,243.0266
+wind_offshore,30 min,2,ridge correction,203.3652,298.8742,0.6081,1.0000,203.3652
+wind_offshore,30 min,2,boosting correction,204.3272,299.2315,0.6062,1.0000,204.3272
+wind_offshore,30 min,2,TSO intraday (reference),401.8282,588.6357,0.2256,1.0000,401.8282
+wind_offshore,30 min,2,TSO current (reference),303.1482,426.6414,0.4158,1.0000,303.1482
+wind_offshore,1 h,4,TSO day-ahead,518.9229,722.3117,0.0000,1.0000,518.9229
+wind_offshore,1 h,4,day-ahead + persisted error,284.8986,411.7838,0.4510,1.0000,284.8986
+wind_offshore,1 h,4,persistence of generation,350.5435,499.7923,0.3245,1.0000,350.5435
+wind_offshore,1 h,4,ridge correction,273.3942,389.8789,0.4732,1.0000,273.3942
+wind_offshore,1 h,4,boosting correction,273.5004,389.8051,0.4729,1.0000,273.5004
+wind_offshore,1 h,4,TSO intraday (reference),401.8282,588.6357,0.2256,1.0000,401.8282
+wind_offshore,1 h,4,TSO current (reference),303.1482,426.6414,0.4158,1.0000,303.1482
+wind_offshore,2 h,8,TSO day-ahead,518.9229,722.3117,0.0000,1.0000,518.9229
+wind_offshore,2 h,8,day-ahead + persisted error,394.4500,558.6625,0.2399,1.0000,394.4500
+wind_offshore,2 h,8,persistence of generation,537.4393,751.2891,-0.0357,1.0000,537.4393
+wind_offshore,2 h,8,ridge correction,367.4330,512.0710,0.2919,1.0000,367.4330
+wind_offshore,2 h,8,boosting correction,372.7837,522.7831,0.2816,1.0000,372.7837
+wind_offshore,2 h,8,TSO intraday (reference),401.8282,588.6357,0.2256,1.0000,401.8282
+wind_offshore,2 h,8,TSO current (reference),303.1482,426.6414,0.4158,1.0000,303.1482
+wind_offshore,4 h,16,TSO day-ahead,518.9229,722.3117,0.0000,1.0000,518.9229
+wind_offshore,4 h,16,day-ahead + persisted error,527.5440,735.9488,-0.0166,1.0000,527.5440
+wind_offshore,4 h,16,persistence of generation,835.9298,1140.7323,-0.6109,1.0000,835.9298
+wind_offshore,4 h,16,ridge correction,459.0651,630.2075,0.1154,1.0000,459.0651
+wind_offshore,4 h,16,boosting correction,473.1067,655.9313,0.0883,1.0000,473.1067
+wind_offshore,4 h,16,TSO intraday (reference),401.8282,588.6357,0.2256,1.0000,401.8282
+wind_offshore,4 h,16,TSO current (reference),303.1482,426.6414,0.4158,1.0000,303.1482
+wind_offshore,6 h,24,TSO day-ahead,518.9229,722.3117,0.0000,1.0000,518.9229
+wind_offshore,6 h,24,day-ahead + persisted error,600.7380,830.2358,-0.1577,1.0000,600.7380
+wind_offshore,6 h,24,persistence of generation,1055.5307,1419.4039,-1.0341,1.0000,1055.5307
+wind_offshore,6 h,24,ridge correction,494.2119,675.4528,0.0476,1.0000,494.2119
+wind_offshore,6 h,24,boosting correction,531.2668,736.5945,-0.0238,1.0000,531.2668
+wind_offshore,6 h,24,TSO intraday (reference),401.8282,588.6357,0.2256,1.0000,401.8282
+wind_offshore,6 h,24,TSO current (reference),303.1482,426.6414,0.4158,1.0000,303.1482
+solar,15 min,1,TSO day-ahead,679.3640,1344.9928,0.0000,1.0000,1410.6443
+solar,15 min,1,day-ahead + persisted error,173.3622,312.5169,0.7448,1.0000,341.4151
+solar,15 min,1,persistence of generation,1126.3285,1908.8689,-0.6579,1.0000,2302.3851
+solar,15 min,1,ridge correction,128.6491,231.8124,0.8106,1.0000,242.1997
+solar,15 min,1,boosting correction,130.3520,275.6086,0.8081,1.0000,259.4905
+solar,15 min,1,TSO intraday (reference),585.9678,1157.0612,0.1375,1.0000,1215.5664
+solar,15 min,1,TSO current (reference),436.6583,849.7852,0.3573,1.0000,898.6831
+solar,30 min,2,TSO day-ahead,679.3640,1344.9928,0.0000,1.0000,1410.6443
+solar,30 min,2,day-ahead + persisted error,246.5359,443.1438,0.6371,1.0000,484.2872
+solar,30 min,2,persistence of generation,1685.4496,2849.5990,-1.4809,1.0000,3428.6306
+solar,30 min,2,ridge correction,189.5175,334.7330,0.7210,1.0000,356.8009
+solar,30 min,2,boosting correction,178.8935,356.7187,0.7367,1.0000,357.5018
+solar,30 min,2,TSO intraday (reference),585.9678,1157.0612,0.1375,1.0000,1215.5664
+solar,30 min,2,TSO current (reference),436.6583,849.7852,0.3573,1.0000,898.6831
+solar,1 h,4,TSO day-ahead,679.3641,1344.9928,0.0000,1.0000,1410.6443
+solar,1 h,4,day-ahead + persisted error,378.7242,679.1352,0.4425,1.0000,733.6270
+solar,1 h,4,persistence of generation,2796.0439,4690.9156,-3.1157,1.0000,5586.9875
+solar,1 h,4,ridge correction,308.9048,536.4588,0.5453,1.0000,578.7339
+solar,1 h,4,boosting correction,269.5013,526.7747,0.6033,1.0000,543.8585
+solar,1 h,4,TSO intraday (reference),585.9679,1157.0612,0.1375,1.0000,1215.5664
+solar,1 h,4,TSO current (reference),436.6584,849.7852,0.3573,1.0000,898.6831
+solar,2 h,8,TSO day-ahead,679.3641,1344.9928,0.0000,1.0000,1410.6443
+solar,2 h,8,day-ahead + persisted error,596.3280,1057.0316,0.1222,1.0000,1098.3624
+solar,2 h,8,persistence of generation,4969.9533,8140.2535,-6.3156,1.0000,9398.8994
+solar,2 h,8,ridge correction,508.9962,873.4352,0.2508,1.0000,933.5167
+solar,2 h,8,boosting correction,413.5160,818.5280,0.3913,1.0000,843.3874
+solar,2 h,8,TSO intraday (reference),585.9679,1157.0612,0.1375,1.0000,1215.5664
+solar,2 h,8,TSO current (reference),436.6584,849.7852,0.3573,1.0000,898.6831
+solar,4 h,16,TSO day-ahead,679.3641,1344.9928,0.0000,1.0000,1410.6443
+solar,4 h,16,day-ahead + persisted error,901.4247,1516.2345,-0.3269,1.0000,1453.4639
+solar,4 h,16,persistence of generation,8984.4225,13802.2701,-12.2248,1.0000,14748.1103
+solar,4 h,16,ridge correction,705.0378,1212.4774,-0.0378,1.0000,1263.8797
+solar,4 h,16,boosting correction,585.1628,1169.7100,0.1387,1.0000,1202.0965
+solar,4 h,16,TSO intraday (reference),585.9679,1157.0612,0.1375,1.0000,1215.5664
+solar,4 h,16,TSO current (reference),436.6584,849.7852,0.3573,1.0000,898.6831
+solar,6 h,24,TSO day-ahead,679.3641,1344.9928,0.0000,1.0000,1410.6443
+solar,6 h,24,day-ahead + persisted error,1099.2835,1741.5148,-0.6181,1.0000,1556.7596
+solar,6 h,24,persistence of generation,12299.3438,17721.4592,-17.1042,1.0000,17567.3265
+solar,6 h,24,ridge correction,738.2993,1307.9360,-0.0868,1.0000,1355.9877
+solar,6 h,24,boosting correction,633.1272,1273.3268,0.0681,1.0000,1305.8840
+solar,6 h,24,TSO intraday (reference),585.9679,1157.0612,0.1375,1.0000,1215.5664
+solar,6 h,24,TSO current (reference),436.6584,849.7852,0.3573,1.0000,898.6831
