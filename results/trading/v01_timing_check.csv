@@ -1,0 +1,37 @@
+target,horizon,gap,version,mae_mw,error_cut_pct
+wind_onshore,15 min,1,v0.1 (no delay),236.825,79.869
+wind_onshore,15 min,2,with 15 min delay,324.648,72.404
+wind_onshore,30 min,2,v0.1 (no delay),324.648,72.404
+wind_onshore,30 min,3,with 15 min delay,400.723,65.937
+wind_onshore,1 h,4,v0.1 (no delay),475.605,59.572
+wind_onshore,1 h,5,with 15 min delay,542.102,53.920
+wind_onshore,2 h,8,v0.1 (no delay),706.374,39.956
+wind_onshore,2 h,9,with 15 min delay,751.171,36.148
+wind_onshore,4 h,16,v0.1 (no delay),949.256,19.312
+wind_onshore,4 h,17,with 15 min delay,974.977,17.126
+wind_onshore,6 h,24,v0.1 (no delay),1054.667,10.355
+wind_onshore,6 h,25,with 15 min delay,1064.002,9.560
+wind_offshore,15 min,1,v0.1 (no delay),158.524,69.451
+wind_offshore,15 min,2,with 15 min delay,204.327,60.625
+wind_offshore,30 min,2,v0.1 (no delay),204.327,60.625
+wind_offshore,30 min,3,with 15 min delay,240.617,53.631
+wind_offshore,1 h,4,v0.1 (no delay),273.500,47.295
+wind_offshore,1 h,5,with 15 min delay,303.259,41.560
+wind_offshore,2 h,8,v0.1 (no delay),372.784,28.162
+wind_offshore,2 h,9,with 15 min delay,391.526,24.550
+wind_offshore,4 h,16,v0.1 (no delay),473.107,8.829
+wind_offshore,4 h,17,with 15 min delay,479.785,7.542
+wind_offshore,6 h,24,v0.1 (no delay),531.267,-2.379
+wind_offshore,6 h,25,with 15 min delay,530.160,-2.165
+solar,15 min,1,v0.1 (no delay),130.352,80.813
+solar,15 min,2,with 15 min delay,178.893,73.668
+solar,30 min,2,v0.1 (no delay),178.893,73.668
+solar,30 min,3,with 15 min delay,226.048,66.727
+solar,1 h,4,v0.1 (no delay),269.501,60.330
+solar,1 h,5,with 15 min delay,310.027,54.365
+solar,2 h,8,v0.1 (no delay),413.516,39.132
+solar,2 h,9,with 15 min delay,442.608,34.850
+solar,4 h,16,v0.1 (no delay),585.163,13.866
+solar,4 h,17,with 15 min delay,600.362,11.629
+solar,6 h,24,v0.1 (no delay),633.127,6.806
+solar,6 h,25,with 15 min delay,632.681,6.872

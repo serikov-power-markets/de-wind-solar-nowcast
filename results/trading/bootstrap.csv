@@ -1,0 +1,16 @@
+,,change_pct,p05,p95
+"persisted error, full",mean,-1.645,-6.423,4.459
+"persisted error, full",std,-11.767,-26.966,-3.428
+"persisted error, full",cvar95,-7.791,-16.062,-0.885
+"nowcast, half",mean,-1.460,-3.650,1.287
+"nowcast, half",std,-7.743,-16.423,-3.355
+"nowcast, half",cvar95,-5.616,-9.887,-2.556
+"nowcast, full",mean,-2.314,-6.393,3.090
+"nowcast, full",std,-12.787,-27.462,-5.304
+"nowcast, full",cvar95,-9.455,-16.219,-3.957
+"nowcast, full, 5 MW dead band",mean,-2.714,-6.719,2.627
+"nowcast, full, 5 MW dead band",std,-12.830,-27.460,-5.389
+"nowcast, full, 5 MW dead band",cvar95,-9.646,-16.275,-4.322
+perfect information (bound),mean,-13.896,-17.991,-8.657
+perfect information (bound),std,-22.995,-36.137,-16.004
+perfect information (bound),cvar95,-18.780,-24.427,-13.810

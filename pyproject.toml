@@ -1,6 +1,6 @@
 [project]
 name = "nowcast"
-version = "0.1.0"
+version = "0.2.0"
 description = "Intraday nowcasts of German wind and solar generation: correcting the TSO day-ahead forecast with live generation and DWD observations"
 requires-python = ">=3.11"
 dependencies = ["pandas>=2.2", "numpy>=2.0", "scikit-learn>=1.5"]

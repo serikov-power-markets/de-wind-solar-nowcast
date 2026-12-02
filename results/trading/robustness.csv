@@ -1,0 +1,9 @@
+,,saving_keur,t,days
+"nowcast, half",all days,66.1762,0.9688,365.0000
+"nowcast, half",without the 5 largest days,54.8119,1.3748,360.0000
+"nowcast, half",without the 20 largest days,-6.3359,-0.1885,345.0000
+"nowcast, half",spreads clipped at 1st/99th percentile,28.4001,0.8606,365.0000
+"nowcast, full",all days,104.8852,0.8074,365.0000
+"nowcast, full",without the 5 largest days,95.2800,1.2374,360.0000
+"nowcast, full",without the 20 largest days,-11.1764,-0.1710,345.0000
+"nowcast, full",spreads clipped at 1st/99th percentile,41.7489,0.6616,365.0000
